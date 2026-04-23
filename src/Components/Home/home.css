@@ -1,0 +1,156 @@
+* {
+    font-family: 'Poppins',sans-serif;
+    padding: 0;
+    margin: 0;
+}
+.home {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #ffffff, #afd8ff);
+  min-height: 80vh;
+}
+
+.tag {
+  background: #eee;
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: 48px;
+  margin: 20px 0;
+  color:#0084ff;
+}
+
+.desc {
+  color: #555;
+  max-width: 500px;
+  margin: auto;
+}
+
+.input-box {
+  margin-top: 20px;
+}
+
+.input-box input {
+  padding: 12px;
+  width: 250px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+.link {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 13px;
+
+}
+
+.rating {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.phone {
+  margin: 40px auto;
+  width: 250px;
+  height: 450px;
+  border: 8px solid black;
+  border-radius: 30px;
+  background: white;
+  
+ 
+}
+
+.screen {
+  margin-top: 40px;
+  margin-left: 10px;
+}
+.dynamic {
+    height: 25px;
+    width: 80px;
+    background-color: black;
+    border-radius: 50px;
+    margin-top: 5px;
+    margin-left: 80px;
+}
+.menu {
+    height: 3px;
+    width: 80px;
+    background-color: black;
+    margin-top: 200px;
+    margin-left:85px;
+    border-radius: 50px;
+}
+.img {
+    height: 280px;
+    width: 220px;
+    margin-top: 20px;
+    margin-right: 10px;
+    border-radius: 10px;
+    
+}
+.cardlefttop {
+  position: absolute;
+  top: 75%;
+  left: 18%;
+  width: 180px;
+  padding: 15px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  font-size: 13px;
+  transition: 0.3s ease;
+   transform: rotate(-10deg);
+}
+.cardleftbottom {
+  position: absolute;
+  top: 120%;
+  left: 18%;
+  width: 180px;
+  padding: 15px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  font-size: 13px;
+  transition: 0.3s ease;
+   transform: rotate(10deg);
+}
+.cardrighttop {
+  position: absolute;
+  top: 120%;
+  left: 65%;
+  width: 180px;
+  padding: 15px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  font-size: 13px;
+  transition: 0.3s ease;
+   transform: rotate(-10deg);
+}
+.cardrightbottom {
+  position: absolute;
+  top: 75%;
+  left: 65%;
+  width: 180px;
+  padding: 15px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  font-size: 13px;
+  transition: 0.3s ease;
+   transform: rotate(10deg);
+}

@@ -1,0 +1,43 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin: 10px 15px;
+  text-decoration: none;
+  color: #555;
+  
+}
+
+.nav {
+  margin-left: 90px;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+}
+
+.login {
+  margin-right: 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
